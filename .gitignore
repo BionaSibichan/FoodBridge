@@ -1,0 +1,27 @@
+
+media/
+.env
+
+# Python
+venv/
+env/
+__pycache__/
+*.pyc
+*.pyo
+
+# Django
+db.sqlite3
+.env
+media/
+
+# React
+node_modules/
+dist/
+
+# IDE
+.vscode/
+.idea/
+
+# System
+.DS_Store
+Thumbs.db
